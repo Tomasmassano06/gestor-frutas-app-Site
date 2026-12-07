@@ -1,30 +1,89 @@
-#  Sistema de Gestão de Frutas e Vendas
+🍎 Sistema de Gestão de Frutas e Vendas
 
-Aplicação de linha de comandos feita em Python para gerir o inventário de frutas e processar pedidos de venda ao cliente.
+📖 Descrição
 
-## Funcionalidades do programa
+O Sistema de Gestão de Frutas e Vendas é uma aplicação desenvolvida para facilitar a gestão de produtos, controlo de stock e registo de vendas numa frutaria.
 
-* **Visualização de Stock:** Mostra uma tabela com o ID, tipo, espécie e peso disponível de todas as frutas.
-* **Consultar Fruta:** Permite pesquisar os detalhes de uma fruta através do seu ID.
-* **Atualizar Fruta:** Altera os dados (tipo, espécie e peso) de uma fruta que ja existe.
-* **Adicionar Fruta:** Regista novas frutas no stock.
-* **Apagar Fruta:** Pode-se apagar uma fruta especificando o ID da fruta.
-* **Fazer Pedido (Venda):**
-  * Verifica a disponibilidade e o peso em stock.
-  * Recolhe os dados do cliente (nome, morada, telefone e cidade).
-  * Tira automaticamente o peso comprado ao stock disponível e mostra um resumo do pedido.
+O projeto foi desenvolvido no âmbito da unidade curricular de Ambientes de Desenvolvimento Colaborativo, recorrendo a ferramentas como Git, GitHub e Docusaurus para documentação e controlo de versões.
 
-## Como Executar
+🎯 Objetivos
 
-### Pré-requisitos
-* **Python** instalado no sistema.
+Gerir produtos de forma eficiente.
+Controlar o stock disponível.
+Registar vendas realizadas.
+Melhorar a organização da informação.
+Aplicar práticas de desenvolvimento colaborativo.
+🚀 Funcionalidades
 
-### Como iniciar o programa
-1. Guarda o código `gestor_frutas.py` numa pasta.
-2. Abre a linha de comandos na pasta onde guardaste o ficheiro.
-3. Executa o seguinte comando:
+Adicionar produtos ao sistema.
+Editar informações dos produtos.
+Remover produtos.
+Consultar inventário disponível.
+Registar vendas.
+Atualizar automaticamente o stock.
+Consultar dados armazenados.
+🛠️ Tecnologias Utilizadas
 
-```bash
+Python
+Docusaurus
+Markdown
+Git
+GitHub
+Node.js
+📂 Estrutura do Projeto
+
+gestorFrutas-main/
+│
+├── docs/
+│   ├── Introducao.md
+│   ├── Funcionalidades.md
+│   ├── Arquitetura.md
+│   ├── Utilizacao.md
+│   ├── Equipa.md
+│   └── Backlog.md
+│
+├── docs_sphinx/
+├── src/
+├── README.md
+└── WIKI.md
+⚙️ Instalação
+
+Clonar o repositório
+
+git clone https://github.com/Tomasmassano06/gestor-frutas-app-Site.git
+Aceder à pasta do projeto
+
+cd gestorFrutas-main
+Executar a aplicação
+
 python gestor_frutas.py
-```
+📚 Documentação
 
+A documentação do projeto encontra-se organizada em várias secções:
+
+Introdução
+Funcionalidades
+Arquitetura
+Utilização
+Equipa
+Backlog
+
+👥 Equipa
+
+Artur
+Tomás
+Daniel
+
+Responsáveis pelo desenvolvimento, documentação e gestão do repositório GitHub.
+
+✅ Estado do Projeto
+
+O projeto encontra-se funcional e concluído para fins académicos.
+
+🔄 Controlo de Versões
+
+O desenvolvimento do projeto foi acompanhado através de Git e GitHub, permitindo o registo da evolução do trabalho através de commits e histórico de alterações.
+
+📄 Licença
+
+Projeto desenvolvido exclusivamente para fins académicos.

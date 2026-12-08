@@ -1,19 +1,19 @@
-🍎 Sistema de Gestão de Frutas e Vendas
+# 🍎 Sistema de Gestão de Frutas e Vendas
 
-📖 Descrição
+## 📖 Descrição
 
 O Sistema de Gestão de Frutas e Vendas é uma aplicação desenvolvida para facilitar a gestão de produtos, controlo de stock e registo de vendas numa frutaria.
 
 O projeto foi desenvolvido no âmbito da unidade curricular de Ambientes de Desenvolvimento Colaborativo, recorrendo a ferramentas como Git, GitHub e Docusaurus para documentação e controlo de versões.
 
-🎯 Objetivos
+## 🎯 Objetivos
 
 Gerir produtos de forma eficiente. Controlar o stock disponível. Registar vendas realizadas. Melhorar a organização da informação. Aplicar práticas de desenvolvimento colaborativo. 🚀 Funcionalidades
 
 Adicionar produtos ao sistema. Editar informações dos produtos. Remover produtos. Consultar inventário disponível. Registar vendas. Atualizar automaticamente o stock. Consultar dados armazenados. 🛠️ Tecnologias Utilizadas
 
 
-Aceder à pasta do projeto
+## Aceder à pasta do projeto
 
 cd gestorFrutas-main Executar a aplicação
 
@@ -23,20 +23,20 @@ A documentação do projeto encontra-se organizada em várias secções:
 
 Introdução Funcionalidades Arquitetura Utilização Equipa Backlog
 
-👥 Equipa
+## 👥 Equipa
 
 Artur Tomás Daniel
 
 Responsáveis pelo desenvolvimento, documentação e gestão do repositório GitHub.
 
-✅ Estado do Projeto
+## ✅ Estado do Projeto
 
 O projeto encontra-se funcional e concluído para fins académicos.
 
-🔄 Controlo de Versões
+## 🔄 Controlo de Versões
 
 O desenvolvimento do projeto foi acompanhado através de Git e GitHub, permitindo o registo da evolução do trabalho através de commits e histórico de alterações.
 
-📄 Licença
+## 📄 Licença
 
 Projeto desenvolvido exclusivamente para fins académicos.

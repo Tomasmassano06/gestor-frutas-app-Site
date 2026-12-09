@@ -1,6 +1,6 @@
-Sistema de Gestão de Frutas e Vendas
+# Sistema de Gestão de Frutas e Vendas
 
-Objetivo do Projeto
+## Objetivo do Projeto
 
 O Sistema de Gestão de Frutas e Vendas foi desenvolvido para facilitar o controlo de stock, gestão de produtos e registo de vendas numa frutaria.
 
@@ -10,7 +10,7 @@ Este projeto foi desenvolvido no âmbito da unidade curricular de Ambientes de D
 
 A aplicação permite gerir um inventário de frutas, controlar o stock disponível e processar pedidos de venda de clientes através de uma interface em linha de comandos desenvolvida em Python.
 
-Objetivos:
+## Objetivos:
 
 -Gerir frutas em stock
 

@@ -1,11 +1,11 @@
-Clonar o repositório
+# Clonar o repositório
 
--git clone: https://github.com/Tomasmassano06/gestor-frutas-app-Site
+- git clone: https://github.com/Tomasmassano06/gestor-frutas-app-Site
 
-Entrar na pasta
+# Entrar na pasta
 
-cd gestorFrutas
+- cd gestorFrutas
 
-Executar
+# Executar
 
-python gestor_frutas.py
+- python gestor_frutas.py

@@ -1,4 +1,4 @@
-# Sistema de Gestão de Frutas 🍎
+# Sistema de Gestão de Frutas 
 
 Bem-vindo ao nosso sistema de gestão de frutas!
 

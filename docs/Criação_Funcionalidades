@@ -1,0 +1,25 @@
+# Gestão de Frutas:
+- Adicionar fruta
+
+- Atualizar fruta
+
+- Consultar fruta
+
+- Apagar fruta
+
+# Gestão de Inventário:
+- Visualização de stock
+
+- Atualização automática de quantidades
+
+# Gestão de Vendas:
+- Registo de vendas
+
+- Consulta de operações
+
+# Persistência:
+- Armazenamento dos dados em ficheiros
+
+## Extras:
+- Logs do sistema 
+- Relatórios PDF

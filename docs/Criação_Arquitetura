@@ -1,0 +1,15 @@
+# A aplicação foi desenvolvida em Python.
+
+# Componentes
+
+## Classe Fruta:
+-Representa cada fruta registada.
+
+## Inventário:
+-Controla produtos e quantidades.
+
+## Sistema de Vendas:
+-Processa pedidos e atualiza stock.
+
+## Persistência:
+-Guarda os dados para utilização futura.

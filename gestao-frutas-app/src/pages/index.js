@@ -33,10 +33,13 @@ export default function Home() {
   return (
     <Layout
       title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      description="Sistema de Gestão de Frutas: gestão de frutas, clientes, envios.">
       <HomepageHeader />
       <main>
-        <HomepageFeatures />
+        <section className="container" style={{padding: '4rem 0', textAlign: 'center'}}>
+           <h2>O que podes fazer com o nosso sistema?</h2>
+           <p>Uma solução simples e eficiente para gerir o teu negócio de frutas.</p>
+        </section>
       </main>
     </Layout>
   );

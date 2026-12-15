@@ -28,3 +28,61 @@
   --ifm-color-primary-lightest: #4fddbf;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+/* Fundo do rodapé */
+
+.footer {
+  background: linear-gradient(
+    135deg,
+    #052e16,
+    #14532d,
+    #166534
+  ) !important;
+
+  padding: 60px 0 30px;
+}
+
+/* Títulos das colunas */
+
+.footer__title {
+  color: #86efac !important;
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+/* Links do rodapé */
+
+.footer__link-item {
+  color: #ffffff !important;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o rato */
+
+.footer__link-item:hover {
+  color: #86efac !important;
+  text-decoration: none;
+}
+
+/* Copyright */
+
+.footer__copyright {
+  color: #d1fae5 !important;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 35px;
+}
+
+/* Adaptar aos telemóveis */
+
+@media screen and (max-width: 768px) {
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer__title {
+    font-size: 18px;
+  }
+}

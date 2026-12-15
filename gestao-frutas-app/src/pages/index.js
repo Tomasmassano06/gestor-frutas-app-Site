@@ -27,7 +27,13 @@ function HomepageHeader() {
           <Link
             className="button button--secondary button--lg"
             to="/docs/intro">
-            Conhecer o Sistema 🍎
+            📖 Explorar Documentação →
+          </Link>
+          
+          <Link
+            className="button button--secondary button--lg"
+            href="https://github.com/Tomasmassano06/gestor-frutas-app-Site/commits/desenvolvimento/">
+            💻 Ver GitHub →
           </Link>
         </div>
       </div>

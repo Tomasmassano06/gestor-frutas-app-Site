@@ -49,9 +49,50 @@ export default function Home() {
       description="Sistema de Gestão de Frutas: gestão de frutas, clientes, envios.">
       <HomepageHeader />
       <main>
-        <section className="container" style={{padding: '4rem 0', textAlign: 'center'}}>
-           <h2>O que podes fazer com o nosso sistema?</h2>
-           <p>Uma solução simples e eficiente para gerir o teu negócio de frutas.</p>
+        <section className="container" style={{padding: '4rem 0'}}>
+          
+           <h2 style={{textAlign: 'center'}}>
+            🍏 Funcionalidades do Sistema
+           </h2>
+           
+           <p style={{textAlign: 'center'}}>
+            Descobre as principais funcionalidades do nosso projeto.
+           </p>
+           
+           <div className={styles.featureCards}>
+            <div className={styles.featureCard}>
+              <h3>🍎 Gestão de Frutas</h3>
+              <p>
+                Permite adicionar, consultar, atualizar e remover frutas do sistema.
+              </p>
+           </div>
+           
+           <div className={styles.featureCard}>
+            <h3>📦 Gestão de Encomendas</h3>
+            <p>
+              Organização de encomendas e cálculo
+              automático dos valores.
+           </p>
+          </div>
+          
+          <div className={styles.featureCard}>
+            <h3>📊 Controlo de Stock</h3>
+            <p>
+              Consulta da disponibilidade das frutas
+              e controlo das quantidades existentes.
+            </p>
+         </div>
+         
+         <div className={styles.featureCard}>
+          <h3>👥 Gestão de Clientes</h3>
+          <p>
+            Registo e organização dos clientes
+            associados às encomendas.
+          </p>
+         </div>
+
+        </div>
+        
         </section>
       </main>
     </Layout>

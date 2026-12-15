@@ -345,19 +345,332 @@
   background-color: #263b2d;
 }
 
-/* Adaptar aos telemóveis */
 
-@media screen and (max-width: 768px) {
-  .theme-doc-markdown {
-    padding: 20px;
-    border-radius: 12px;
-  }
+/* =====================================
+   BOTÕES ANTERIOR E SEGUINTE
+===================================== */
 
-  .theme-doc-markdown h1 {
-    font-size: 2rem;
-  }
+/* Cartões de navegação */
 
-  .theme-doc-markdown h2 {
-    font-size: 1.5rem;
-  }
+.pagination-nav__link {
+  background: linear-gradient(
+    135deg,
+    #f0fdf4,
+    #dcfce7
+  );
+
+  border: 1px solid #bbf7d0;
+  border-radius: 16px;
+
+  padding: 22px;
+
+  box-shadow: 0 5px 15px rgba(22, 101, 52, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o rato */
+
+.pagination-nav__link:hover {
+  background: linear-gradient(
+    135deg,
+    #dcfce7,
+    #bbf7d0
+  );
+
+  border-color: #22c55e;
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 12px 25px rgba(22, 101, 52, 0.18);
+
+  text-decoration: none;
+}
+
+/* Títulos dos botões */
+
+.pagination-nav__label {
+  color: #166534;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* Texto Previous e Next */
+
+.pagination-nav__sublabel {
+  color: #4b5563;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* =====================================
+   MODO ESCURO
+===================================== */
+
+[data-theme='dark'] .pagination-nav__link {
+  background: linear-gradient(
+    135deg,
+    #1b3023,
+    #254b33
+  );
+
+  border-color: #34543d;
+}
+
+[data-theme='dark'] .pagination-nav__link:hover {
+  background: #315d40;
+  border-color: #86efac;
+}
+
+[data-theme='dark'] .pagination-nav__label {
+  color: #86efac;
+}
+
+[data-theme='dark'] .pagination-nav__sublabel {
+  color: #d1d5db;
+}
+
+
+/* =====================================
+   CAIXAS INFORMATIVAS - GESTÃO DE FRUTAS
+===================================== */
+ 
+/* Estilo geral das caixas */
+ 
+.theme-admonition {
+  border-radius: 16px;
+  padding: 20px;
+  margin: 25px 0;
+ 
+  border-left-width: 5px;
+ 
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+ 
+  transition: transform 0.3s ease;
+}
+ 
+/* Animação */
+ 
+.theme-admonition:hover {
+  transform: translateY(-3px);
+}
+ 
+/* Títulos das caixas */
+ 
+.theme-admonition .admonitionHeading {
+  font-size: 17px;
+  font-weight: 800;
+}
+ 
+/* 💡 Caixas de dicas */
+ 
+.theme-admonition-tip {
+  background-color: #f0fdf4;
+  border-left-color: #22c55e;
+  color: #14532d;
+}
+ 
+/* ℹ️ Caixas informativas */
+ 
+.theme-admonition-info {
+  background-color: #eff6ff;
+  border-left-color: #3b82f6;
+  color: #1e40af;
+}
+ 
+/* ⚠️ Caixas de aviso */
+ 
+.theme-admonition-warning {
+  background-color: #fffbeb;
+  border-left-color: #f59e0b;
+  color: #92400e;
+}
+ 
+/* 📝 Caixas de notas */
+ 
+.theme-admonition-note {
+  background-color: #f8fafc;
+  border-left-color: #64748b;
+  color: #334155;
+}
+ 
+/* =====================================
+   MODO ESCURO
+===================================== */
+ 
+[data-theme='dark'] .theme-admonition-tip {
+  background-color: #173d29;
+  color: #d1fae5;
+}
+ 
+[data-theme='dark'] .theme-admonition-info {
+  background-color: #172e4a;
+  color: #dbeafe;
+}
+ 
+[data-theme='dark'] .theme-admonition-warning {
+  background-color: #45320e;
+  color: #fef3c7;
+}
+ 
+[data-theme='dark'] .theme-admonition-note {
+  background-color: #293341;
+  color: #e2e8f0;
+}
+
+
+/* Estrutura das tabelas */
+ 
+.theme-doc-markdown table {
+  width: 100%;
+  display: table;
+ 
+  border-collapse: separate;
+  border-spacing: 0;
+ 
+  border-radius: 15px;
+  overflow: hidden;
+ 
+  border: 1px solid #bbf7d0;
+ 
+  box-shadow: 0 5px 20px rgba(22, 101, 52, 0.08);
+ 
+  margin-top: 25px;
+  margin-bottom: 30px;
+}
+ 
+/* Cabeçalhos */
+ 
+.theme-doc-markdown table thead th {
+  background: #166534;
+  color: white;
+ 
+  padding: 18px;
+  font-size: 15px;
+  font-weight: 700;
+ 
+  border-color: #15803d;
+}
+ 
+/* Células */
+ 
+.theme-doc-markdown table tbody td {
+  padding: 15px;
+  border-color: #dcfce7;
+ 
+  transition: background-color 0.2s ease;
+}
+ 
+/* Linhas alternadas */
+ 
+.theme-doc-markdown table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+ 
+.theme-doc-markdown table tbody tr:nth-child(even) {
+  background-color: #f0fdf4;
+}
+ 
+/* Efeito ao passar o rato */
+ 
+.theme-doc-markdown table tbody tr:hover {
+  background-color: #dcfce7;
+}
+ 
+/* =====================================
+   MODO ESCURO
+===================================== */
+ 
+[data-theme='dark'] .theme-doc-markdown table {
+  border-color: #34543d;
+}
+ 
+[data-theme='dark'] .theme-doc-markdown table thead th {
+  background: #14532d;
+  color: #ffffff;
+}
+ 
+[data-theme='dark'] .theme-doc-markdown table tbody td {
+  border-color: #34543d;
+}
+ 
+[data-theme='dark'] .theme-doc-markdown table tbody tr:nth-child(odd) {
+  background-color: #1b2b22;
+}
+ 
+[data-theme='dark'] .theme-doc-markdown table tbody tr:nth-child(even) {
+  background-color: #263b2d;
+}
+ 
+[data-theme='dark'] .theme-doc-markdown table tbody tr:hover {
+  background-color: #315d40;
+}
+
+
+/* Blocos de código */
+
+.theme-code-block {
+  border-radius: 16px !important;
+
+  overflow: hidden;
+
+  border: 1px solid #166534;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+
+  margin: 25px 0;
+
+  transition: all 0.3s ease;
+}
+
+/* Animação ao passar o rato */
+
+.theme-code-block:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 12px 30px rgba(22, 101, 52, 0.2);
+}
+
+/* Fundo do código */
+
+.theme-code-block pre {
+  background-color: #111827 !important;
+
+  border-radius: 0;
+
+  padding: 20px;
+}
+
+/* Texto do código */
+
+.theme-code-block code {
+  font-family: 'SFMono-Regular', Consolas, monospace;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+/* Botão de copiar */
+
+.theme-code-block button {
+  border-radius: 8px;
+
+  transition: all 0.3s ease;
+}
+
+/* Efeito no botão de copiar */
+
+.theme-code-block button:hover {
+  background-color: #166534;
+}
+
+/* =====================================
+   MODO ESCURO
+===================================== */
+
+[data-theme='dark'] .theme-code-block {
+  border-color: #22c55e;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
 }

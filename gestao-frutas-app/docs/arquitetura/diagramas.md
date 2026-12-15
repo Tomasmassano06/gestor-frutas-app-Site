@@ -28,4 +28,5 @@ Introduz os dados necessários.
 O sistema valida a informação.
 A operação é executada.
 O resultado é apresentado.
-:::tip Nesta página serão adicionados diagramas visuais da arquitetura e dos processos. :::
+
+::: tip Nesta página serão adicionados diagramas visuais da arquitetura e dos processos. :::

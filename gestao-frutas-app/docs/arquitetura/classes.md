@@ -26,4 +26,4 @@ Representa os clientes associados às encomendas.
 
 Representa as encomendas realizadas, incluindo os produtos, quantidades e respetivo valor total.
 
-:::info A estrutura apresentada é conceptual e deverá ser ajustada às classes efetivamente implementadas no projeto. :::
+::: info A estrutura apresentada é conceptual e deverá ser ajustada às classes efetivamente implementadas no projeto. :::

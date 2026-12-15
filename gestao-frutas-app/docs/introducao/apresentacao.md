@@ -14,3 +14,9 @@ A gestão manual de produtos e encomendas pode dificultar a consulta de informa�
 - Clientes que pretendem conhecer a disponibilidade antes de encomendar.
 - Gestores que necessitam de acompanhar produtos e stock.
 - Equipa de desenvolvimento que mantém o projeto.
+
+## Âmbito
+As histórias de utilizador no Trello incluem operações CRUD de frutas, pesquisa, stock, encomendas, clientes e registo de operações. O estado de cada funcionalidade deve ser confirmado no código e nos testes.
+
+## Como consultar esta documentação
+Começa pelos objetivos, explora as funcionalidades, consulta a arquitetura e termina na gestão do projeto e nos testes.

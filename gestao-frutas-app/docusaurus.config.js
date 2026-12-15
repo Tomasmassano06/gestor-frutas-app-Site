@@ -82,27 +82,96 @@ const config = {
       colorMode: {
         respectPrefersColorScheme: true,
       },
-      navbar: {
-        title: 'Página Incial',
-        logo: {
-          alt: 'Página Inicial',
-          src: 'img/fruta-da-epoca.jpg',
+  navbar: {
+  title: 'Gestão de Frutas',
+
+  logo: {
+    alt: 'Gestão de Frutas',
+  },
+
+  items: [
+    {
+      to: '/',
+      label: '🏠 Início',
+      position: 'left',
+    },
+
+    {
+      label: '📚 Documentação',
+      position: 'left',
+      items: [
+        {
+          label: '📖 Introdução',
+          to: '/docs/intro',
         },
-        items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
-            position: 'left',
-            label: 'Tutorial',
-          },
-          {to: '/blog', label: 'Blog', position: 'left'},
-          {
-            href: 'https://github.com/facebook/docusaurus',
-            label: 'GitHub',
-            position: 'right',
-          },
-        ],
-      },
+        {
+          label: '🎯 Objetivos',
+          to: '/docs/introducao/objetivos',
+        },
+        {
+          label: '🏗️ Arquitetura',
+          to: '/docs/arquitetura/visao-geral',
+        },
+        {
+          label: '🧪 Testes',
+          to: '/docs/testes/plano-testes',
+        },
+      ],
+    },
+
+    {
+      label: '🍎 Funcionalidades',
+      position: 'left',
+      items: [
+        {
+          label: '🍏 Gestão de Frutas',
+          to: '/docs/funcionalidades/gestao-frutas',
+        },
+        {
+          label: '📦 Encomendas',
+          to: '/docs/funcionalidades/encomendas',
+        },
+        {
+          label: '📊 Controlo de Stock',
+          to: '/docs/funcionalidades/controlo-stock',
+        },
+        {
+          label: '👥 Gestão de Clientes',
+          to: '/docs/funcionalidades/gestao-clientes',
+        },
+      ],
+    },
+
+    {
+      label: '📋 Gestão do Projeto',
+      position: 'left',
+      items: [
+        {
+          label: '📌 Trello',
+          to: '/docs/gestao-projeto/trello',
+        },
+        {
+          label: '📚 Product Backlog',
+          to: '/docs/gestao-projeto/product-backlog',
+        },
+        {
+          label: '🚀 Sprint 1',
+          to: '/docs/gestao-projeto/sprint-1',
+        },
+        {
+          label: '🗺️ Roadmap',
+          to: '/docs/gestao-projeto/roadmap',
+        },
+      ],
+    },
+
+    {
+      href: 'https://github.com/Tomasmassano06/gestor-frutas-app-Site',
+      label: '💻 GitHub',
+      position: 'right',
+    },
+  ],
+},
       footer: {
         style: 'dark',
         links: [

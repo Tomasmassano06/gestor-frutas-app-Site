@@ -86,3 +86,71 @@
     font-size: 18px;
   }
 }
+
+/* Fundo da barra superior */
+
+.navbar {
+  background: linear-gradient(
+    135deg,
+    #052e16,
+    #14532d,
+    #166534
+  ) !important;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Nome do site */
+
+.navbar__title {
+  color: white !important;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+/* Links da barra */
+
+.navbar__link {
+  color: white !important;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+/* Efeito ao passar o rato */
+
+.navbar__link:hover {
+  color: #86efac !important;
+}
+
+/* Link da página selecionada */
+
+.navbar__link--active {
+  color: #86efac !important;
+}
+
+/* Menus suspensos */
+
+.dropdown__menu {
+  background-color: #14532d;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+/* Links dentro dos menus */
+
+.dropdown__link {
+  color: white !important;
+}
+
+/* Efeito nos links dos menus */
+
+.dropdown__link:hover {
+  background-color: #166534;
+  color: #86efac !important;
+}
+
+/* Ícone do menu no telemóvel */
+
+.navbar__toggle {
+  color: white;
+}

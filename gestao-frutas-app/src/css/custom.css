@@ -253,3 +253,111 @@
 [data-theme='dark'] .theme-doc-markdown a {
   color: #86efac;
 }
+
+
+/* Cartão principal da documentação */
+
+.theme-doc-markdown {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+
+  border: 1px solid #dcfce7;
+}
+
+/* Título principal */
+
+.theme-doc-markdown h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+/* Títulos das secções */
+
+.theme-doc-markdown h2 {
+  font-size: 1.8rem;
+  margin-top: 40px;
+  margin-bottom: 20px;
+
+  padding-bottom: 10px;
+  border-bottom: 2px solid #bbf7d0;
+}
+
+/* Parágrafos */
+
+.theme-doc-markdown p {
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+/* Listas */
+
+.theme-doc-markdown li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+/* Tabelas */
+
+.theme-doc-markdown table {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Cabeçalho das tabelas */
+
+.theme-doc-markdown table th {
+  background-color: #166534;
+  color: white;
+  padding: 15px;
+}
+
+/* Células das tabelas */
+
+.theme-doc-markdown table td {
+  padding: 14px;
+}
+
+/* Linhas alternadas */
+
+.theme-doc-markdown table tr:nth-child(even) {
+  background-color: #f0fdf4;
+}
+
+/* Modo escuro */
+
+[data-theme='dark'] .theme-doc-markdown {
+  background: #1b2b22;
+  border-color: #34543d;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme='dark'] .theme-doc-markdown h2 {
+  border-bottom-color: #34543d;
+}
+
+[data-theme='dark'] .theme-doc-markdown table tr:nth-child(even) {
+  background-color: #263b2d;
+}
+
+/* Adaptar aos telemóveis */
+
+@media screen and (max-width: 768px) {
+  .theme-doc-markdown {
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .theme-doc-markdown h1 {
+    font-size: 2rem;
+  }
+
+  .theme-doc-markdown h2 {
+    font-size: 1.5rem;
+  }
+}

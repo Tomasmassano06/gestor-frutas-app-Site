@@ -90,9 +90,10 @@
 
 .featureCards {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 25px;
   margin-top: 40px;
+  justify-content: center;
 }
 
 /* Design dos cartões */
@@ -165,4 +166,25 @@
 
 [data-theme='dark'] .featureCard p {
   color: #d1d5db;
+}
+
+.featureCards:has(> .featureCard:nth-child(3):last-child) {
+  grid-template-columns: repeat(3, 280px);
+  justify-content: center;
+}
+
+/* Adaptar aos tablets */
+
+@media screen and (max-width: 996px) {
+  .featureCards:has(> .featureCard:nth-child(3):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Adaptar aos telemóveis */
+
+@media screen and (max-width: 600px) {
+  .featureCards:has(> .featureCard:nth-child(3):last-child) {
+    grid-template-columns: 1fr;
+  }
 }

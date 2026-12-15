@@ -92,8 +92,50 @@ export default function Home() {
          </div>
 
         </div>
+          
+          </section>
+
+       <section className="container" style={{padding: '4rem 0'}}>
         
-        </section>
+        <h2 style={{textAlign: 'center'}}>
+          💻 Desenvolvimento do Projeto
+        </h2>
+        <p style={{textAlign: 'center'}}>
+          Descobre como organizámos, desenvolvemos e
+          documentámos o nosso projeto Gestão de Frutas.
+        </p>
+        
+        <div className={styles.featureCards}>
+          <div className={styles.featureCard}>
+            <h3>🏗️ Arquitetura do Sistema</h3>
+            <p>
+              Conhece a estrutura do projeto,
+              a organização do código e os
+              principais componentes da aplicação.
+           </p>
+         </div>
+         
+         <div className={styles.featureCard}>
+          <h3>📋 Gestão com Trello</h3>
+          <p>
+            Explora o Product Backlog,
+            as histórias de utilizadoras, 
+            as sprints e a organização das tarefas.
+          </p>
+         </div>
+         
+         <div className={styles.featureCard}>
+          <h3>💻 Git e GitHub</h3>
+          <p>
+            Descobre como utilizámos o GitHub
+            para controlar versões,
+            realizar commits e colaborar no projeto.
+          </p>
+         </div>
+         
+        </div>
+
+         </section>
       </main>
     </Layout>
   );

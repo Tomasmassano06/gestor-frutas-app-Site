@@ -15,7 +15,14 @@ function HomepageHeader() {
         <Heading as="h1" className="hero__title">
           🍎 Gestão de Frutas 🍏
         </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
+        <p className="hero__subtitle">
+            🍏 Uma solução inteligente para
+            controlo de stock, organização de encomendas
+            e gestão de clientes.
+            <br />
+            🚀 Descobre como desenvolvemos este projeto,
+            desde a arquitetura até à gestão colaborativa.
+        </p>
         <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"

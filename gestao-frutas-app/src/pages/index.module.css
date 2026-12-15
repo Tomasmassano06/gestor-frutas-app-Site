@@ -3,11 +3,20 @@
  * and scoped locally.
  */
 
-.heroBanner {
-  padding: 4rem 0;
+ .heroBanner {
+    padding: 6rem 0;
   text-align: center;
   position: relative;
   overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #14532d,
+    #16a34a,
+    #86efac
+  );
+  
+  color: white;
 }
 
 @media screen and (max-width: 996px) {

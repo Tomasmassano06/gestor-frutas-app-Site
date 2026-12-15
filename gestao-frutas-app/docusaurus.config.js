@@ -158,6 +158,12 @@ const config = {
     },
 
     {
+      label: '👥 Equipa',
+      to: '/docs/equipa/equipa-projeto',
+      position: 'left',
+    },
+
+    {
       href: 'https://github.com/Tomasmassano06/gestor-frutas-app-Site',
       label: '💻 GitHub',
       position: 'right',

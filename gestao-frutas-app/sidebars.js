@@ -86,6 +86,15 @@ const sidebars = {
 
     {
       type: 'category',
+      label: '👥 Equipa',
+      collapsed: false,
+      items: [
+        'equipa/equipa-projeto',
+      ],
+    },
+
+    {
+      type: 'category',
       label: '✅ Conclusão',
       collapsed: true,
       items: [

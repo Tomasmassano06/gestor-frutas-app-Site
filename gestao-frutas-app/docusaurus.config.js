@@ -106,48 +106,64 @@ const config = {
       footer: {
         style: 'dark',
         links: [
-          {
-            title: 'Docs',
-            items: [
-              {
-                label: 'Tutorial',
-                to: '/docs/intro',
-              },
-            ],
-          },
-          {
-            title: 'Community',
-            items: [
-              {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-              },
-              {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
-              },
-              {
-                label: 'X',
-                href: 'https://x.com/docusaurus',
-              },
-            ],
-          },
-          {
-            title: 'More',
-            items: [
-              {
-                label: 'Blog',
-                to: '/blog',
-              },
-              {
-                label: 'GitHub',
-                href: 'https://github.com/facebook/docusaurus',
-              },
-            ],
-          },
-        ],
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
-      },
+    {
+      title: '🍎 Gestão de Frutas',
+      items: [
+        {
+          label: '🏠 Página Inicial',
+          to: '/',
+        },
+        {
+          label: '📖 Sobre o Projeto',
+          to: '/docs/intro',
+        },
+        {
+          label: '🎯 Objetivos',
+          to: '/docs/introducao/objetivos',
+        },
+      ],
+    },
+
+    {
+      title: '📚 Documentação',
+      items: [
+        {
+          label: '🍏 Funcionalidades',
+          to: '/docs/funcionalidades/gestao-frutas',
+        },
+        {
+          label: '🏗️ Arquitetura',
+          to: '/docs/arquitetura/visao-geral',
+        },
+        {
+          label: '🧪 Testes',
+          to: '/docs/testes/plano-testes',
+        },
+      ],
+    },
+
+    {
+      title: '💻 Desenvolvimento',
+      items: [
+        {
+          label: '📋 Gestão do Projeto',
+          to: '/docs/gestao-projeto/trello',
+        },
+        {
+          label: '🚀 Sprints',
+          to: '/docs/gestao-projeto/sprint-1',
+        },
+        {
+          label: '💻 GitHub',
+          href: 'https://github.com/Tomasmassano06/gestor-frutas-app-Site',
+        },
+      ],
+    },
+  ],
+
+  copyright: `© ${new Date().getFullYear()} Gestão de Frutas | Projeto Académico | Desenvolvido com Docusaurus 🍎`,
+},
+      
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,

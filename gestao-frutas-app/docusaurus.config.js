@@ -85,10 +85,6 @@ const config = {
   navbar: {
   title: 'Gestão de Frutas',
 
-  logo: {
-    alt: 'Gestão de Frutas',
-  },
-
   items: [
     {
       to: '/',
@@ -102,11 +98,11 @@ const config = {
       items: [
         {
           label: '📖 Introdução',
-          to: '/docs/intro',
+          to: '/docs/introducao/apresentacao',
         },
         {
           label: '🎯 Objetivos',
-          to: '/docs/introducao/objetivos',
+          to: '/docs/docs/introducao/objetivos',
         },
         {
           label: '🏗️ Arquitetura',

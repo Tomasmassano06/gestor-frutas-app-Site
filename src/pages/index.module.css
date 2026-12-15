@@ -1,0 +1,190 @@
+/**
+ * CSS files with the .module.css suffix will be treated as CSS modules
+ * and scoped locally.
+ */
+
+ .heroBanner {
+    padding: 6rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #14532d,
+    #16a34a,
+    #86efac
+  );
+
+  color: white;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem;
+  }
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Título principal da página inicial */
+
+.heroBanner h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  color: white;
+  text-align: center;
+
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.25);
+
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+/* Estilo dos botões da página inicial */
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* Personalização dos botões */
+
+.buttons a {
+  background-color: white;
+  color: #166534;
+  border: 2px solid white;
+  border-radius: 30px;
+
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+
+  transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o rato */
+
+.buttons a:hover {
+  background-color: #dcfce7;
+  color: #14532d;
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Organização dos cartões */
+
+.featureCards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+  justify-content: center;
+}
+
+/* Design dos cartões */
+
+.featureCard {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+/* Títulos dos cartões */
+
+.featureCard h3 {
+  color: #166534;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+/* Descrições dos cartões */
+
+.featureCard p {
+  color: #4b5563;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Animação ao passar o rato */
+
+.featureCard:hover {
+  transform: translateY(-10px);
+
+  box-shadow: 0 15px 30px rgba(22, 101, 52, 0.2);
+
+  border-color: #22c55e;
+}
+
+/* Adaptar aos tablets */
+
+@media screen and (max-width: 996px) {
+  .featureCards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Adaptar aos telemóveis */
+
+@media screen and (max-width: 600px) {
+  .featureCards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Compatibilidade com modo escuro */
+
+[data-theme='dark'] .featureCard {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+[data-theme='dark'] .featureCard h3 {
+  color: #86efac;
+}
+
+[data-theme='dark'] .featureCard p {
+  color: #d1d5db;
+}
+
+.featureCards:has(> .featureCard:nth-child(3):last-child) {
+  grid-template-columns: repeat(3, 280px);
+  justify-content: center;
+}
+
+/* Adaptar aos tablets */
+
+@media screen and (max-width: 996px) {
+  .featureCards:has(> .featureCard:nth-child(3):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Adaptar aos telemóveis */
+
+@media screen and (max-width: 600px) {
+  .featureCards:has(> .featureCard:nth-child(3):last-child) {
+    grid-template-columns: 1fr;
+  }
+}

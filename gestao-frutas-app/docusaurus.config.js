@@ -164,7 +164,7 @@ const config = {
     },
 
     {
-      href: 'https://github.com/Tomasmassano06/gestor-frutas-app-Site',
+      href: 'https://github.com/Tomasmassano06/gestor-frutas-app-Site/tree/desenvolvimento',
       label: '💻 GitHub',
       position: 'right',
     },
@@ -222,7 +222,7 @@ const config = {
         },
         {
           label: '💻 GitHub',
-          href: 'https://github.com/Tomasmassano06/gestor-frutas-app-Site',
+          href: 'https://github.com/Tomasmassano06/gestor-frutas-app-Site/tree/desenvolvimento',
         },
       ],
     },

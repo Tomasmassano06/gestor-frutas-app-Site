@@ -1,5 +1,6 @@
 ---
-title:  Classes do Sistema sidebar_label: Classes do Sistema
+title: "Classes do Sistema"
+sidebar_label: "Classes do Sistema"
 ---
 
 ## 🏗️ Classes do Sistema

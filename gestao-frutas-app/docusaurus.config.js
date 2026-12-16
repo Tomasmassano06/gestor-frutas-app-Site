@@ -98,7 +98,7 @@ const config = {
         },
         {
           label: '🎯 Objetivos',
-          to: '/docs/docs/introducao/objetivos',
+          to: '/docs/introducao/objetivos',
         },
         {
           label: '🏗️ Arquitetura',

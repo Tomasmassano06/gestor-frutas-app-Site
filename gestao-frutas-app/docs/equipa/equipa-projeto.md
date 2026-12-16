@@ -1,5 +1,6 @@
 ---
-title: 👥 Equipa do Projeto sidebar_label: Equipa do Projeto
+title: "👥 Equipa do Projeto"
+sidebar_label: "Equipa do Projeto"
 ---
 
 ## 👥 Equipa de Desenvolvimento

@@ -1,5 +1,6 @@
 ---
-title: Sprint 1: Consola de Texto
+title: "Sprint 1: Consola de Texto"
+sidebar_label: "Sprint 1"
 ---
 
 # Sprint 1: Consola de Texto

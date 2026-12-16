@@ -1,5 +1,6 @@
 ---
-title: Diagramas do Sistema sidebar_label: Diagramas
+title: "Diagramas do Sistema"
+sidebar_label: "Diagramas"
 ---
 
 
